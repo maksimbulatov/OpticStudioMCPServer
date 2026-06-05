@@ -2,6 +2,8 @@
 
 An MCP (Model Context Protocol) server that enables AI assistants to interact with Zemax OpticStudio for optical design tasks. Works with **Claude Desktop**, **Claude Code**, and **Ollama** (local LLMs).
 
+> This is a fork of [jaruiz6363/OpticStudioMCPServer](https://github.com/jaruiz6363/OpticStudioMCPServer) by Javier A. Ruiz, extended with **non-sequential (NSC) simulation** support. See [Acknowledgments](#acknowledgments).
+
 ## Table of Contents
 
 - [Prerequisites](#prerequisites)
@@ -28,6 +30,7 @@ An MCP (Model Context Protocol) server that enables AI assistants to interact wi
 - [Example Workflow](#example-workflow)
 - [Project Structure](#project-structure)
 - [Troubleshooting](#troubleshooting)
+- [Acknowledgments](#acknowledgments)
 - [License](#license)
 
 ---
@@ -521,6 +524,21 @@ Set the `MCP_SERVER_PATH` environment variable to the full path of `ZemaxMCP.Ser
 
 ---
 
+## Acknowledgments
+
+This project is a fork of [OpticStudioMCPServer](https://github.com/jaruiz6363/OpticStudioMCPServer), created by **Javier A. Ruiz** and released under the MIT License. The original project provides the MCP server foundation, sequential ray-tracing tools, optimization, glass catalog handling, and the build/configuration tooling.
+
+This fork extends that work with **non-sequential (NSC) simulation** support — system mode switching, NCE object management, non-sequential ray tracing, and detector data readout (see [Non-Sequential Tools](#non-sequential-tools)).
+
+Many thanks to Javier A. Ruiz for making the original openly available.
+
+---
+
 ## License
 
-MIT License - Copyright (c) 2026 Javier A Ruiz. See [LICENSE](LICENSE) for details. Note: A valid Zemax OpticStudio license is required for operation.
+MIT License.
+
+- Copyright (c) 2026 Javier A. Ruiz (original project)
+- Copyright (c) 2026 Maksim Bulatov / Optolab Ltd (non-sequential extensions)
+
+See [LICENSE](LICENSE) for details. Note: A valid Zemax OpticStudio license is required for operation.
